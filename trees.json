@@ -1,0 +1,58 @@
+[
+  {
+    "id": "neem-a-block",
+    "common_name": "Neem",
+    "local_name": "Kadulimba (कडुलिंब)",
+    "scientific_name": "Azadirachta indica",
+    "family": "Meliaceae",
+    "location": "A Block Courtyard",
+    "native_region": "Indian Subcontinent",
+    "height_approx": "15–20 m",
+    "features": [
+      "Pinnate leaves with serrated, curved leaflets",
+      "Rough, fissured dark brown bark",
+      "Small, fragrant white star-shaped flowers in spring",
+      "Oval green-to-yellow drupe fruits"
+    ],
+    "ecological_benefits": "Acts as a natural air purifier, provides dense shade year-round, improves soil moisture retention, and supports pollinators.",
+    "uses_and_care": "Widely used in traditional medicine and organic pest control. Thrives in tropical climates with minimal watering once established.",
+    "image": "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "banyan-main-gate",
+    "common_name": "Indian Banyan",
+    "local_name": "Vad (वड)",
+    "scientific_name": "Ficus benghalensis",
+    "family": "Moraceae",
+    "location": "Near Main Gate",
+    "native_region": "India",
+    "height_approx": "20–30 m",
+    "features": [
+      "Aerial prop roots that thicken into secondary trunks",
+      "Large, glossy, leathery oval leaves",
+      "Reddish-orange fig fruits consumed by birds",
+      "Wide, spreading canopy"
+    ],
+    "ecological_benefits": "Keystone species that shelters birds, bats, and insects while storing significant carbon and cooling surrounding microclimates.",
+    "uses_and_care": "India's national tree, often planted for shade in public spaces. Requires ample ground space for lateral root expansion.",
+    "image": "https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "peepal-parking",
+    "common_name": "Peepal",
+    "local_name": "Pimpal (पिंपळ)",
+    "scientific_name": "Ficus religiosa",
+    "family": "Moraceae",
+    "location": "East Parking Walkway",
+    "native_region": "Indian Subcontinent & Indochina",
+    "height_approx": "15–25 m",
+    "features": [
+      "Distinctive heart-shaped leaves with long drip tips",
+      "Light grey, smooth bark that flakes slightly with age",
+      "Young leaves emerge reddish-pink before turning green"
+    ],
+    "ecological_benefits": "Releases oxygen efficiently during daylight hours, supports urban bird diversity, and traps airborne dust.",
+    "uses_and_care": "Valued in traditional wellness and cultural landscapes. Hardy and drought-tolerant once rooted.",
+    "image": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=900&q=80"
+  }
+]
