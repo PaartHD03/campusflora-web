@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusFlora AI | AIthena — ITM Kharghar</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="logo">🌿</span>
+        <div>
+          <h1>CampusFlora AI</h1>
+          <p class="subtitle">AIthena • ITM Business School, Kharghar</p>
+        </div>
+      </a>
+      <a href="index.html" id="back-btn" class="btn-secondary hidden">← All Trees</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Directory / Search View -->
+    <section id="catalog-view">
+      <div class="hero">
+        <h2>Explore Campus Biodiversity</h2>
+        <p>Scan a QR tag on any tree across campus, or browse the catalog below.</p>
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Search by name, scientific name, or location..."
+        />
+      </div>
+      <div id="tree-grid" class="grid"></div>
+    </section>
+
+    <!-- Single Tree Detail View (Loaded via ?id=...) -->
+    <section id="detail-view" class="hidden"></section>
+  </main>
+
+  <footer class="footer">
+    <p>Built by <strong>AIthena</strong> • MBA Applied AI (2026–2028) • ITM Skills University</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
