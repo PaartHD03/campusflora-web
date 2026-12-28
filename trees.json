@@ -1,0 +1,21 @@
+[
+  {
+    "common_name": "Blue Spruce",
+    "local_name": "सुनहरा सफरिंज (Sunhara Safiranj)",
+    "scientific_name": "Picea pungens",
+    "family": "Pinaceae",
+    "native_region": "North America, particularly New Mexico and Arizona",
+    "height_approx": "Up to 60 feet (18 meters)",
+    "features": [
+      "Pyramidal shape with dense foliage",
+      "Distinctively dark blue-green needle coloration",
+      "Short needles firmly attached that resist winter desiccation",
+      "Conical growth habit ideal for small gardens"
+    ],
+    "ecological_benefits": "Provides shade, improves air quality through needle drop and transpiration, stabilizes soil with shallow root systems.",
+    "uses_and_care": "Valued as an ornamental shrub; best suited for containers or shelter belts; requires regular pruning to maintain shape and water during dry summers.",
+    "id": "tree1",
+    "location": "Tree1",
+    "image": "photos/tree1.jpg"
+  }
+]
